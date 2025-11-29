@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memorável</title>
+    <script src="./mecanismo.js"></script>
+    <link rel="stylesheet" href="./estilo.css">
+</head>
+<body>
+    <div id="table">
+        <script>
+            n = game.table.qntCards;
+            for(let i = n; i > 0; i--){
+                document.write(`<div class="cards" id="card-${(n-i)<10 ? "0"+(n-i) : n-i}"></div>`);
+            }
+        </script>
+    </div>
+
+    <div id="menu">
+        <div>
+            Vitórias: 
+            <span id="visor_qntWin"></span>
+        </div>
+
+        <div>
+            <button id="btn_start">Start Game</button>
+        </div>
+    </div>
+</body>
+</html>

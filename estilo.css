@@ -1,0 +1,100 @@
+        @import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&display=swap');
+        
+        
+        body{
+            width: 100%; 
+            margin: 0;
+
+            background-image: url(./Imagens/green-background.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            font-family: "Bitcount Prop Single", system-ui;
+        }
+
+        body, #menu{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+    #menu{
+        cursor:default;
+        border: gray double 10px;
+        background: black;
+        color: darkcyan;
+        font-size: 30px;
+
+        width: 420px;
+        height: 180px;
+
+        justify-content: space-evenly;
+        flex-direction: column;
+        
+    }
+
+
+    #btn_start{
+        animation-duration: 2s;
+        padding: 15px 20px 15px 20px;
+        background: goldenrod;
+        
+        border: none;
+        border-radius: 15px;
+
+        cursor: pointer;
+        color: white;
+        font-size: 20px;
+        font-family: "Bitcount Prop Single", system-ui;
+    }
+
+    #btn_start:hover{
+        background: darkcyan;
+    }
+
+    
+
+
+
+    #table{
+        margin: 20px;
+        width: 680px;
+        background: rgba(160, 160, 160, 0.5);
+        border-radius: 10px;
+        padding: 30px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .cards{
+        width: 135px; height: 190px;
+        background-color: darkcyan;
+        border-radius: 25px;
+        border: 3px solid goldenrod;
+    }
+
+
+
+
+    @media (max-width: 840px){
+            body{
+                flex-direction: column;
+            }
+
+            #table{
+                width: 80%;
+                height: 90%;
+                padding: 15px;
+                gap: 15px;
+            }
+
+            .cards{
+                width: 14%; 
+                height: 110px;
+                padding: 20px;
+            }
+       }
